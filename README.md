@@ -32,14 +32,19 @@ streamlit run app.py
 
 ## 📷 Output
 
-<img width="1366" height="768" alt="Screenshot 2026-04-22 132840" src="https://github.com/user-attachments/assets/ec7ffb9d-99b4-4fdb-a9ba-811e71d2b000" />
-<img width="1366" height="768" alt="Screenshot 2026-04-22 132853" src="https://github.com/user-attachments/assets/8bf30466-339c-4709-ba1a-45ca272407b7" />
-<img width="1366" height="768" alt="Screenshot 2026-04-22 132914" src="https://github.com/user-attachments/assets/0d8048f4-3f96-447d-b9ef-cde709aad6c6" />
-<img width="1366" height="768" alt="Screenshot 2026-04-22 132926" src="https://github.com/user-attachments/assets/aac4453c-5e88-4f24-8608-64dd7f5b4219" />
-<img width="1366" height="768" alt="Screenshot 2026-04-22 132933" src="https://github.com/user-attachments/assets/bc3d2f4f-0ef9-4e55-9f1e-4be5e70f3182" />
-<img width="1366" height="768" alt="Screenshot 2026-04-22 132941" src="https://github.com/user-attachments/assets/8b07004e-26e0-41e2-a234-90f2aa32de19" />
-<img width="1366" height="768" alt="Screenshot 2026-04-22 133014" src="https://github.com/user-attachments/assets/c0ff1b22-da83-4d84-8727-ceb0071d0863" />
-<img width="1366" height="768" alt="Screenshot 2026-04-22 185519" src="https://github.com/user-attachments/assets/1abc0ce2-4613-4614-a1c2-c7133845b9c9" />
+
+<img width="1348" height="621" alt="Screenshot 2026-04-22 132840" src="https://github.com/user-attachments/assets/fea5b627-6e56-402f-9b83-439ea97d2f83" />
+<img width="1331" height="617" alt="Screenshot 2026-04-22 132853" src="https://github.com/user-attachments/assets/09e239a0-d9cc-48f8-8f62-b7e754e4a4f4" />
+<img width="1340" height="630" alt="Screenshot 2026-04-22 132914" src="https://github.com/user-attachments/assets/5e4df732-193c-4650-95d1-846be3b9e64d" />
+<img width="1329" height="586" alt="Screenshot 2026-04-22 132926" src="https://github.com/user-attachments/assets/75233753-01a2-4ae7-bdc2-993a8b1180f6" />
+<img width="1338" height="621" alt="Screenshot 2026-04-22 132933" src="https://github.com/user-attachments/assets/86699c82-1d3e-46ce-be1b-c4943550e360" />
+<img width="1353" height="632" alt="Screenshot 2026-04-22 132941" src="https://github.com/user-attachments/assets/5ca4c714-31fa-449b-9450-0833e37b2d5c" />
+<img width="1366" height="629" alt="Screenshot 2026-04-22 133014" src="https://github.com/user-attachments/assets/6b5615aa-78d3-4b21-85aa-0fb9c2635200" />
+
+
+
+
+
 
 
 
