@@ -32,14 +32,8 @@ streamlit run app.py
 
 ## 📷 Output
 
-https://1drv.ms/i/c/7e1db29a99683219/IQBfFC-Ek83bQIGoELmIJzKOAacZydHGEXDOKcgllhAckeg?e=wpIcfe
-https://1drv.ms/i/c/7e1db29a99683219/IQCLx8YPh0ZXR78iYeQ4gnqGAUrykw-aMjmguBtAIGyW2Fs?e=XbW6sd
-https://1drv.ms/i/c/7e1db29a99683219/IQC9ArXCOAZ_T5ix2yvBZutaAQqtqceO8vgK4aJYcA4CpOA?e=pLEWqy
-https://1drv.ms/i/c/7e1db29a99683219/IQAZbWEIUaXxSqnRufaxY4djAQ4P-rIEc3eOISfT09v_jBg?e=R4Dmfk
-https://1drv.ms/i/c/7e1db29a99683219/IQBmXgy3t-6aT4MihVp7iF4pAaOA8jI1LtCCRPxGJgYY7Fo?e=SPzEhQ
-https://1drv.ms/i/c/7e1db29a99683219/IQCVmdkyBrnMQbqKNgwUPn-JARMRBb4j8zeTGk9ib6tXZSE?e=s5XYIk
-https://1drv.ms/i/c/7e1db29a99683219/IQARTcshVqnaRYMo1bkRwlb2AZDWKcp-qVcqVLp9FrYey4E?e=tildnO
-https://1drv.ms/i/c/7e1db29a99683219/IQAT-iYRn0gES7T0qom5903CAQHmjGpV0k9IBZHO339Sr7o?e=NqxgeQ
+<img width="1366" height="768" alt="Screenshot 2026-04-22 132840" src="https://github.com/user-attachments/assets/ec7ffb9d-99b4-4fdb-a9ba-811e71d2b000" />
+
 
 ## 👤 Author
 
